@@ -7,6 +7,7 @@ Ball Frenzy is a Java game built using OpenCV and JavaFX that uses computer visi
 Move a tennis ball in front of your webcam to control your character and navigate through the game.
 
 https://github.com/user-attachments/assets/4d0c4432-e914-4d52-8157-8412ec89b6d8 -- Video of game
+
 Note: Player movement is controlled using a physical tennis ball held in front of the webcam. OpenCV tracks the ball's movement and translates it into in-game controls.
 
 
